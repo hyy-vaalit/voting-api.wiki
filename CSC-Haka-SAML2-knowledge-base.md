@@ -21,7 +21,7 @@ https://confluence.csc.fi/display/HAKA/Metadata
 
 https://confluence.csc.fi/display/HAKA/SAML-profiili
 
-[Avaimen vaihtaminen](https://confluence.csc.fi/display/HAKA/SAML-varmenteen+vaihtaminen)
+[Sertifikaatin vaihtaminen](https://confluence.csc.fi/display/HAKA/SAML-varmenteen+vaihtaminen)
 
 ## CSC Hakan Testipalvelu
 
