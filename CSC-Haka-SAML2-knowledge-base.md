@@ -1,5 +1,11 @@
 Vaalijärjestelmä [rekisteröidään](https://confluence.csc.fi/display/HAKA/Usein+kysytyt+kysymykset#Useinkysytytkysymykset-Mitätietojaresurssirekisteriinvähintääntäytyysyöttääuudestapalvelusta(ServiceProvider)?) Service Providerina (SP) CSC Hakan resurssirekisteriin.
 
+## Sisäänkirjautuminen
+* Käyttäjä ohjataan suoraan Helsingin yliopiston kirjautumissivulle. 
+* Käyttäjän ei pidä joutua valitsemaan kotiorganisaatiotansa CSC Hakan WAYF-välisivun listasta. 
+* Sisäänkirjautumisessa kelpuutetaan ainoastaan Helsingin yliopiston käyttäjätunnukset (entityID=xyz.helsinki.fi).
+* Sisäänkirjautuneen käyttäjän äänioikeus tarkistetaan paikallisessa (omassa) tietokannassa olevasta äänioikeutettujen rekisteristä.
+
 Metadata: 
 https://confluence.csc.fi/display/HAKA/Metadata
 
