@@ -1,5 +1,7 @@
 Vaalijärjestelmä [rekisteröidään](https://confluence.csc.fi/display/HAKA/Usein+kysytyt+kysymykset#Useinkysytytkysymykset-Mitätietojaresurssirekisteriinvähintääntäytyysyöttääuudestapalvelusta(ServiceProvider)?) Service Providerina (SP) CSC Hakan resurssirekisteriin.
 
+Tekninen toteutus käyttää SAML2-kirjastoa, mutta *ei* käytä Shibbolethia.
+
 ## Sisäänkirjautuminen
 * Käyttäjä ohjataan suoraan Helsingin yliopiston kirjautumissivulle. 
 * Käyttäjän ei pidä joutua valitsemaan kotiorganisaatiotansa CSC Hakan WAYF-välisivun listasta. 
