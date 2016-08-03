@@ -8,7 +8,8 @@ Tekninen toteutus käyttää SAML2-kirjastoa, mutta *ei* käytä Shibbolethia.
 * Sisäänkirjautumisessa kelpuutetaan ainoastaan Helsingin yliopiston käyttäjätunnukset (entityID=xyz.helsinki.fi).
 * Sisäänkirjautuneen käyttäjän äänioikeus tarkistetaan paikallisessa (omassa) tietokannassa olevasta äänioikeutettujen rekisteristä.
 
-Metadata: 
+
+## Metadata
 https://confluence.csc.fi/display/HAKA/Metadata
 
 > Haka-operaattori julkaisee uuden metadatan keskimäärin kerran kahden viikon kuluessa. Metadatassa ilmoitetaan validuntil-attribuutti, joka ilmaisee metadatan vanhenemisen.
@@ -16,5 +17,11 @@ https://confluence.csc.fi/display/HAKA/Metadata
 >
 > Ilmoitteassasi Haka-operointiin entiteettisi metatiedon muutoksesta huomoi, että muutos tulee voimaan vasta seuraavan metadatajulkaisun yhteydessä. Julkaisuhetkestä kuluu vielä vuorkausi ennen kuin kaikki muut entiteetit ovat noutaneet uuden metadatan.
 
-Issues:
+## CSC Hakan Testipalvelu
+
+https://confluence.csc.fi/display/HAKA/Testipalvelimet
+
+[Test metadata](https://haka.funet.fi/metadata/haka_test_metadata_signed.xml)
+
+# Issues:
 * [SAML2 metadata is not found from EntitiesDescriptor (plural) with idp_metadata_parser()](https://github.com/onelogin/ruby-saml/issues/346)
