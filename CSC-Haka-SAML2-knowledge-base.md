@@ -21,7 +21,11 @@ https://confluence.csc.fi/display/HAKA/Metadata
 
 https://confluence.csc.fi/display/HAKA/SAML-profiili
 
-[Sertifikaatin vaihtaminen](https://confluence.csc.fi/display/HAKA/SAML-varmenteen+vaihtaminen)
+* [Sertifikaatin vaihtaminen](https://confluence.csc.fi/display/HAKA/SAML-varmenteen+vaihtaminen)
+* [SAML-varmenteet](https://confluence.csc.fi/display/HAKA/Usein+kysytyt+kysymykset#Useinkysytytkysymykset-Varmenteet)
+  * Hakassa käytettävän SAML-viestien vaihdon suojaamiseen tarkoitetun varmenteen uusimiseen on varattava aikaa n. kuukausi. 
+  * SAML-varmenne julkaistaan muille verkoston entiteeteille Haka-metadatassa. Hakassa metadatan normaali julkaisusykli on noin kerran kahden viikon aikana. 
+  * Huomaa, että käyttäjälle näkyvän HTTP-liikenteen suojaamiseen käytettävän SSL-varmenteen ei tarvitse olla sama, jota käytetään Hakassa SAML-viestien suojaamiseen.
 
 ## CSC Hakan Testipalvelu
 
