@@ -8,4 +8,4 @@ https://confluence.csc.fi/display/HAKA/Metadata
 > Ilmoitteassasi Haka-operointiin entiteettisi metatiedon muutoksesta huomoi, että muutos tulee voimaan vasta seuraavan metadatajulkaisun yhteydessä. Julkaisuhetkestä kuluu vielä vuorkausi ennen kuin kaikki muut entiteetit ovat noutaneet uuden metadatan.
 
 Issues:
-[SAML2 metadata is not found from EntitiesDescriptor (plural) with idp_metadata_parser()](https://github.com/onelogin/ruby-saml/issues/346)
+* [SAML2 metadata is not found from EntitiesDescriptor (plural) with idp_metadata_parser()](https://github.com/onelogin/ruby-saml/issues/346)
