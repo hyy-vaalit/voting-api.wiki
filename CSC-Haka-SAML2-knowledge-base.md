@@ -17,6 +17,11 @@ https://confluence.csc.fi/display/HAKA/Metadata
 >
 > Ilmoitteassasi Haka-operointiin entiteettisi metatiedon muutoksesta huomoi, että muutos tulee voimaan vasta seuraavan metadatajulkaisun yhteydessä. Julkaisuhetkestä kuluu vielä vuorkausi ennen kuin kaikki muut entiteetit ovat noutaneet uuden metadatan.
 
+## SAML-profiili
+
+https://confluence.csc.fi/display/HAKA/SAML-profiili
+
+
 ## CSC Hakan Testipalvelu
 
 https://confluence.csc.fi/display/HAKA/Testipalvelimet
