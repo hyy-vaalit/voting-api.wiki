@@ -1,3 +1,4 @@
+Vaalijärjestelmä [rekisteröidään](https://confluence.csc.fi/display/HAKA/Usein+kysytyt+kysymykset#Useinkysytytkysymykset-Mitätietojaresurssirekisteriinvähintääntäytyysyöttääuudestapalvelusta(ServiceProvider)?) Service Providerina (SP) CSC Hakan resurssirekisteriin.
 
 Metadata: 
 https://confluence.csc.fi/display/HAKA/Metadata
