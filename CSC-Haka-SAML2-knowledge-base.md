@@ -38,9 +38,14 @@ https://confluence.csc.fi/display/HAKA/SAML-profiili
 
 ## CSC Hakan Testipalvelu
 
-https://confluence.csc.fi/display/HAKA/Testipalvelimet
-
-[Test metadata](https://haka.funet.fi/metadata/haka_test_metadata_signed.xml)
+* [Hakan ohjeet](https://confluence.csc.fi/display/HAKA/Testipalvelimet)
+* [Hakan Test metadata](https://haka.funet.fi/metadata/haka_test_metadata_signed.xml)
+* Vaalijärjestelmän Hakaan rekisteröity testi-SP:
+  * SP Login page URL: http://localhost.enemy.fi:3000/saml_sp_login/new
+  * SP Consumer URL: http://localhost.enemy.fi:3000/saml_sp_login/consume
+  * Issuer: hyy.voting.test.local
+  * Name identifier format: urn:oasis:names:tc:SAML:2.0:nameid-format:persistent
+  * Sertifikaatit: kysy Petrus Repo
 
 # Issues:
 * [SAML2 metadata is not found from EntitiesDescriptor (plural) with idp_metadata_parser()](https://github.com/onelogin/ruby-saml/issues/346)
