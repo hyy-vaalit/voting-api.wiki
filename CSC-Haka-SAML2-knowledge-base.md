@@ -10,12 +10,14 @@ Tekninen toteutus käyttää sovelluskerroksen [SAML2-kirjastoa](https://github.
 * Käyttäjä ohjataan suoraan Helsingin yliopiston kirjautumissivulle. 
 * Käyttäjän ei pidä joutua valitsemaan kotiorganisaatiotansa CSC Hakan WAYF-välisivun listasta. 
 * Sisäänkirjautumisessa kelpuutetaan ainoastaan Helsingin yliopiston käyttäjätunnukset (entityID=xyz.helsinki.fi).
-* IdP välittää sisäänkirjautumisen tiedoissa opiskelijanumeron (`schacPersonalUniqueCode`).
+* IdP välittää sisäänkirjautumisen tiedoissa opiskelijanumeron.
 * Sisäänkirjautuneen käyttäjän äänioikeus tarkistetaan opiskelijanumeroa vasten paikallisesta (omasta) äänioikeutettujen rekisteristä (`Voters` taulu).
 
 ## Attribuutit
 
+* Opiskelijanumero: [schacPersonalUniqueCode](https://confluence.csc.fi/display/HAKA/funetEduPersonSchema2dot2#funetEduPersonSchema2dot2-schacPersonalUniqueCode)
 * [SP:n pyydettävissä olevat attribuutit](https://confluence.csc.fi/display/HAKA/Attributes+requested+by+SP-servers)
+* [Helsingin yliopiston attribuutit](http://www.helsinki.fi/atk/urn/)
 
 
 ## Metadata
