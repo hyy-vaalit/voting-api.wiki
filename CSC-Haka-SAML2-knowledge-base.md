@@ -10,7 +10,8 @@ Tekninen toteutus käyttää sovelluskerroksen [SAML2-kirjastoa](https://github.
 * Käyttäjä ohjataan suoraan Helsingin yliopiston kirjautumissivulle. 
 * Käyttäjän ei pidä joutua valitsemaan kotiorganisaatiotansa CSC Hakan WAYF-välisivun listasta. 
 * Sisäänkirjautumisessa kelpuutetaan ainoastaan Helsingin yliopiston käyttäjätunnukset (entityID=xyz.helsinki.fi).
-* Sisäänkirjautuneen käyttäjän äänioikeus tarkistetaan paikallisessa (omassa) tietokannassa olevasta äänioikeutettujen rekisteristä.
+* IdP välittää sisäänkirjautumisen tiedoissa opiskelijanumeron (`schacPersonalUniqueCode`).
+* Sisäänkirjautuneen käyttäjän äänioikeus tarkistetaan opiskelijanumeroa vasten paikallisesta (omasta) äänioikeutettujen rekisteristä (`Voters` taulu).
 
 ## Attribuutit
 
