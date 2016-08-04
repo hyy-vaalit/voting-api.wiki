@@ -4,7 +4,7 @@ Vaalijärjestelmä [rekisteröidään](https://confluence.csc.fi/display/HAKA/Us
 
 Vaalijärjestelmä ohjaa käyttäjän suoraan Helsingin yliopiston sisäänkirjautumissivulle (Identity Provider, IdP). 
 
-Tekninen toteutus käyttää SAML2-kirjastoa, mutta *ei* käytä Shibbolethia.
+Tekninen toteutus käyttää sovelluskerroksen [SAML2-kirjastoa](https://github.com/onelogin/ruby-saml), mutta *ei* käytä Shibbolethia. Shibboleth on web-applikaatioserverikerroksen toteutus, josta ei v2016 löytynyt kypsännäköistä toteutusta Rubyn Puma/Unicorn-applikaatioserverille. Vaalijärjestelmällä ei ole käytettävissä Apachea.
 
 ## Sisäänkirjautuminen
 * Käyttäjä ohjataan suoraan Helsingin yliopiston kirjautumissivulle. 
