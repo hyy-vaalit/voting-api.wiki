@@ -1,4 +1,8 @@
-Vaalijärjestelmä [rekisteröidään](https://confluence.csc.fi/display/HAKA/Usein+kysytyt+kysymykset#Useinkysytytkysymykset-Mitätietojaresurssirekisteriinvähintääntäytyysyöttääuudestapalvelusta(ServiceProvider)?) Service Providerina (SP) CSC Hakan resurssirekisteriin.
+# CSC Haka
+
+Vaalijärjestelmä [rekisteröidään](https://confluence.csc.fi/display/HAKA/Usein+kysytyt+kysymykset#Useinkysytytkysymykset-Mitätietojaresurssirekisteriinvähintääntäytyysyöttääuudestapalvelusta(ServiceProvider)?) Service Providerina (SP) CSC Hakan resurssirekisteriin. 
+
+Vaalijärjestelmä ohjaa käyttäjän suoraan Helsingin yliopiston sisäänkirjautumissivulle (Identity Provider, IdP). 
 
 Tekninen toteutus käyttää SAML2-kirjastoa, mutta *ei* käytä Shibbolethia.
 
@@ -7,6 +11,10 @@ Tekninen toteutus käyttää SAML2-kirjastoa, mutta *ei* käytä Shibbolethia.
 * Käyttäjän ei pidä joutua valitsemaan kotiorganisaatiotansa CSC Hakan WAYF-välisivun listasta. 
 * Sisäänkirjautumisessa kelpuutetaan ainoastaan Helsingin yliopiston käyttäjätunnukset (entityID=xyz.helsinki.fi).
 * Sisäänkirjautuneen käyttäjän äänioikeus tarkistetaan paikallisessa (omassa) tietokannassa olevasta äänioikeutettujen rekisteristä.
+
+## Attribuutit
+
+* [SP:n pyydettävissä olevat attribuutit](https://confluence.csc.fi/display/HAKA/Attributes+requested+by+SP-servers)
 
 
 ## Metadata
