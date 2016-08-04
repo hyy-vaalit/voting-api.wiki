@@ -46,6 +46,7 @@ https://confluence.csc.fi/display/HAKA/SAML-profiili
   * Issuer: hyy.voting.test.local
   * Name identifier format: urn:oasis:names:tc:SAML:2.0:nameid-format:persistent
   * Sertifikaatit: kysy Petrus Repo
+  * [Resurssirekisterissä id=773](https://rr.funet.fi/rr/sp_view.php?id=773)
 
 # Issues:
 * [SAML2 metadata is not found from EntitiesDescriptor (plural) with idp_metadata_parser()](https://github.com/onelogin/ruby-saml/issues/346)
