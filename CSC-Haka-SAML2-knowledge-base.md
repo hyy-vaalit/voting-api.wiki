@@ -57,8 +57,11 @@ Generoitu self-signed cert:
 `openssl req -x509 -nodes -newkey rsa:2048 -keyout key.pem -out cert.pem -days 3650`
 
 * Hakan vaatima minimipituus 2048 bits
-* `DirName:/C=FI/ST=ESL/L=Helsinki/O=Helsingin yliopiston ylioppilaskunta/CN=vaalit.hyy.fi/emailAddress=vaalit@hyy.fi`
+* `DirName:/C=FI/ST=ESL/L=Helsinki/O=Helsingin yliopiston ylioppilaskunta/CN=vaalit.hyy.fi`
+* Jätä email tyhjäksi
 
+Näytä sertifikaatin tiedot:
+`openssl x509 -in cert.pem -text -noout`
 
 # Issues:
 * [SAML2 metadata is not found from EntitiesDescriptor (plural) with idp_metadata_parser()](https://github.com/onelogin/ruby-saml/issues/346)
