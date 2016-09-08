@@ -22,7 +22,8 @@ Tekninen toteutus käyttää sovelluskerroksen [SAML2-kirjastoa](https://github.
 
 
 ## Metadata
-https://confluence.csc.fi/display/HAKA/Metadata
+
+https://wiki.eduuni.fi/display/CSCHAKA/Metadata
 
 > Haka-operaattori julkaisee uuden metadatan keskimäärin kerran kahden viikon kuluessa. Metadatassa ilmoitetaan validuntil-attribuutti, joka ilmaisee metadatan vanhenemisen.
 > Hakassa metadata on voimassa maksimissaan neljä viikkoa julkaisusta.
